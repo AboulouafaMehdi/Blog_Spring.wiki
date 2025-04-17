@@ -1,5 +1,3 @@
-Voici une planification adaptée à votre projet Blog Spring Boot actuel:
-
 # 📅 Planification Agile - Projet Blog Spring Boot
 
 ## 1. Rôles Scrum Adaptés
