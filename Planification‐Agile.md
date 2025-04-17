@@ -1,114 +1,102 @@
-Here's a comprehensive **2ème rendu** solution for your two-person team (Mehdi & Abdelah) using GitHub Wiki format:
+Voici une planification adaptée à votre projet Blog Spring Boot actuel:
 
----
+# 📅 Planification Agile - Projet Blog Spring Boot
 
-# **📅 Planification Agile - Projet Blog Spring Boot**  
-*(Scrum pour équipe de 2 personnes)*  
+## 1. Rôles Scrum Adaptés
+| Rôle | Responsabilités | Assignation |
+|------|-----------------|-------------|
+| **Product Owner** | Priorisation du backlog, validation des fonctionnalités | Mehdi |
+| **Scrum Master** | Animation des cérémonies, résolution des blocages | Abdelah |
+| **Équipe Dev** | Implémentation technique | Mehdi + Abdelah |
 
-## **1. Rôles Scrum Adaptés**  
-| Rôle               | Responsabilités                          | Assignation          |  
-|--------------------|------------------------------------------|----------------------|  
-| **Product Owner**  | Prioriser le backlog, valider les US     | Abdelah              |  
-| **Scrum Master**   | Faciliter les cérémonies, résoudre blocages | Mehdi               |  
-| **Équipe Dev**     | Implémentation technique                 | Mehdi + Abdelah      |  
+*Note*: Rotation des rôles à chaque sprint pour équilibrer les responsabilités.
 
-*Note* : Vous alternerez les rôles PO/SM chaque sprint.
+## 2. Product Backlog (Priorisé)
 
----
+### Thème: Base de l'application
+- **US1**: En tant qu'utilisateur, je peux m'inscrire avec username/mot de passe *(5 pts)*
+- **US2**: En tant qu'utilisateur, je peux me connecter à mon compte *(3 pts)*
+- **US3**: En tant qu'utilisateur, je peux me déconnecter via une confirmation *(2 pts)*
 
-## **2. Product Backlog** *(Priorisé)*  
-### **Thème : Authentification**  
-- **US1** : En tant qu'utilisateur, je peux m'inscrire avec email/mot de passe *(5 pts)*  
-- **US2** : En tant qu'utilisateur, je peux me connecter via JWT *(3 pts)*  
-- **US3** : En tant qu'utilisateur, je peux réinitialiser mon mot de passe *(8 pts)*  
-
-### **Thème : Articles**  
-- **US4** : En tant qu'auteur, je peux créer un article en Markdown *(13 pts)*  
-- **US5** : En tant que visiteur, je peux filtrer les articles par catégorie *(5 pts)*  
+### Thème: Gestion du blog
+- **US4**: En tant qu'utilisateur connecté, je peux créer un article *(8 pts)*
+- **US5**: En tant que visiteur, je peux consulter la liste des articles *(3 pts)*
+- **US6**: En tant qu'auteur, je peux modifier/supprimer mes propres articles *(5 pts)*
 
 *Estimation avec la suite de Fibonacci (1, 2, 3, 5, 8, 13...)*
 
----
+## 3. Découpage en Sprints (1 semaine/sprint)
 
-## **3. Découpage en Sprints** *(2 semaines/sprint)*  
-### **Sprint 1 - MVP Authentification**  
-**Goal** : Livrer un système d'authentification fonctionnel  
-- US1 (Inscription)  
-- US2 (Connexion)  
-- Setup CI/CD  
+### Sprint 1 - Authentification
+**Goal**: Système d'authentification complet
+- US1 (Inscription)
+- US2 (Connexion)
+- US3 (Déconnexion)
+- Configuration Spring Security
 
 ```mermaid
 gantt
     title Sprint 1 - Authentification
-    dateFormat  YYYY-MM-DD
-    section US1
-    Inscription Frontend :a1, 2025-05-01, 5d
-    Inscription Backend  :after a1, 4d
-    section US2
-    Connexion JWT       :2025-05-06, 6d
+    dateFormat YYYY-MM-DD
+    section Configuration
+    Setup Spring Security :a1, 2023-10-01, 2d
+    section US1-3
+    Inscription :a2, after a1, 3d
+    Connexion/Déconnexion :a3, after a2, 2d
 ```
 
-### **Sprint 2 - Contenu de Base**  
-**Goal** : Livrer la gestion CRUD des articles  
-- US4 (Création articles)  
-- US5 (Filtres)  
+### Sprint 2 - Blog MVP
+**Goal**: Gestion basique des articles
+- US4 (Création articles)
+- US5 (Liste articles)
+- US6 (CRUD articles)
 
----
+## 4. Sprint Backlog (Sprint 1)
+| Tâche | Estim. | Assigné | Statut |
+|-------|--------|---------|--------|
+| Configuration Spring Security | 4h | Abdelah | Done |
+| Modèle User et UserService | 3h | Mehdi | Done |
+| Formulaire d'inscription | 2h | Abdelah | Done |
+| Validation côté serveur | 3h | Mehdi | Done |
+| Page de login | 2h | Abdelah | Done |
+| Page de déconnexion | 1h | Mehdi | Done |
+| Tests unitaires UserService | 4h | Abdelah | Done |
 
-## **4. Sprint Backlog Exemple** *(Sprint 1)*  
-| Tâche                          | Estim. | Assigné   | Statut   |  
-|--------------------------------|--------|-----------|----------|  
-| Maquette page inscription      | 2h     | Abdelah   | Done     |  
-| API POST /register             | 3h     | Mehdi     | In Progress |  
-| Tests unitaires JWT            | 4h     | Mehdi     | Todo     |  
+## 5. Planification des Releases
+| Version | Date | Contenu |
+|---------|------|---------|
+| v0.1 | 2023-10-07 | Authentification complète |
+| v0.2 | 2023-10-14 | Blog MVP (CRUD articles) |
+| v1.0 | 2023-10-21 | Système commentaires + UI améliorée |
 
----
+## 6. Outils Utilisés
+### GitHub
+1. **Repository**: https://github.com/abou57mehdi/Blog_Spring
+2. **Issues**: Utilisation pour le suivi des US et bugs
+3. **Branches**: 
+   - `master`: code stable
+   - `feature/xxx`: développement de fonctionnalités
 
-## **5. Planification des Releases**  
-| Version | Date       | Contenu                          |  
-|---------|------------|-----------------------------------|  
-| v0.1    | 2025-05-15 | Authentification                 |  
-| v0.2    | 2025-05-29 | Gestion articles                 |  
-| v1.0    | 2025-06-12 | Intégration complète             |  
+### Outils d'intégration
+1. **Spring Boot**: Framework principal
+2. **Thymeleaf**: Moteur de templates
+3. **Bootstrap**: UI responsive
 
----
+## 7. Gestion du Temps
+### Calendrier de travail
+- **Sessions de code**: 3 fois par semaine (2h)
+- **Code review**: Avant chaque merge
+- **Planning**: Dimanche soir (30min)
 
-## **6. Outils Recommandés**  
-### **Option Gratuite (GitHub)**  
-1. **Projects** :  
-   ```markdown
-   ![Board](https://docs.github.com/assets/cb-80327/images/help/projects/board-view.png)
-   ```
-   - Colonnes : Backlog → Sprint → In Progress → Done  
-   - Automatisation avec GitHub Actions  
-
-2. **Diagrammes** :  
-   - Mermaid pour Gantt (exemple ci-dessus)  
-   - Exporter en PNG via [Mermaid Live Editor](https://mermaid.live)  
-
-### **Option Premium**  
-- Jira (gratuit pour étudiants)  
-- ClickUp (Gantt + Scrum intégrés)  
-
----
-
-## **7. Gestion du Temps**  
-### **Calendrier Scrum**  
-- **Daily Standup** : 10 min chaque matin (discord)  
-- **Sprint Planning** : 1h en début de sprint (discord)  
-- **Rétrospective** : 30 min en fin de sprint (discord)  
-
-*Exemple de routine :*  
+*Suivi d'avancement:*
 ```mermaid
 journey
-    title Journée Type
-    section Daily
-      Réunion standup: 5: Mehdi
-      Réunion standup: 5: Abdelah
-    section Travail
-      Développement: 45: Mehdi
-      Revue code: 15: Abdelah
+    title Progression Sprint 1
+    section Semaine 1
+      Configuration: 5: Mehdi, Abdelah
+      Modèle User: 5: Mehdi, Abdelah
+      Formulaires: 4: Mehdi, Abdelah
+    section Semaine 2
+      Tests: 3: Mehdi
+      UI Finale: 4: Abdelah
 ```
-
----
-
