@@ -84,7 +84,7 @@ gantt
 ### Calendrier de travail
 - **Sessions de code**: 3 fois par semaine (2h)
 - **Code review**: Avant chaque merge
-- **Planning**: Dimanche soir (30min)
+- **Planning**: Vendredi soir (30min)
 
 *Suivi d'avancement:*
 ```mermaid
