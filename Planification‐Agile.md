@@ -27,9 +27,9 @@ Below is the text rewritten exactly as provided so you can copy and paste it dir
 
 ---
 
-# Découpage en Sprints pour le Projet de Blog
+## 3. Découpage en Sprints pour le Projet de Blog
 
-## Sprint 1 - Authentification (1 semaine)
+# Sprint 1 - Authentification (1 semaine)
 **Objectif**: Système d'authentification complet  
 - **US1**: Inscription utilisateur  
 - **US2**: Connexion utilisateur  
@@ -41,13 +41,13 @@ gantt
     title Sprint 1 - Authentification
     dateFormat YYYY-MM-DD
     section Configuration
-    Setup Spring Security :a1, 2023-10-01, 2d
+    Setup Spring Security :a1, 2025-03-14, 2d
     section US1-3
     Inscription :a2, after a1, 3d
     Connexion/Déconnexion :a3, after a2, 2d
 ```
 
-## Sprint 2 - Blog MVP (1 semaine)
+# Sprint 2 - Blog MVP (1 semaine)
 **Objectif**: Gestion basique des articles  
 - **US4**: Création d'articles  
 - **US5**: Affichage liste d'articles  
@@ -59,11 +59,11 @@ gantt
     title Sprint 2 - Blog MVP
     dateFormat YYYY-MM-DD
     section Articles
-    Création/Liste :b1, 2023-10-08, 3d
+    Création/Liste :b1, 2025-03-21, 3d
     CRUD complet :b2, after b1, 4d
 ```
 
-## Sprint 3 - Interactions Sociales (1 semaine)
+# Sprint 3 - Interactions Sociales (1 semaine)
 **Objectif**: Permettre aux utilisateurs d'interagir avec le contenu  
 - **US8**: Système de "J'aime" sur les articles  
 - **US9**: Ajout de commentaires sur les articles  
@@ -74,12 +74,12 @@ gantt
     title Sprint 3 - Interactions Sociales
     dateFormat YYYY-MM-DD
     section Social
-    Likes :c1, 2023-10-15, 2d
+    Likes :c1, 2025-03-28, 2d
     Commentaires :c2, after c1, 3d
     Gestion commentaires :c3, after c2, 2d
 ```
 
-## Sprint 4 - Amélioration UX (1 semaine)
+# Sprint 4 - Amélioration UX (1 semaine)
 **Objectif**: Améliorer l'expérience utilisateur  
 - **US11**: Navigation par fil d'Ariane  
 - **US12**: Interface responsive  
@@ -91,13 +91,13 @@ gantt
     title Sprint 4 - Amélioration UX
     dateFormat YYYY-MM-DD
     section UX
-    Fil d'Ariane :d1, 2023-10-22, 1d
+    Fil d'Ariane :d1, 2025-04-5, 1d
     Responsive :d2, after d1, 2d
     Fragments :d3, after d2, 2d
     Feedback :d4, after d3, 2d
 ```
 
-## Sprint 5 - Raffinement (1 semaine)
+# Sprint 5 - Raffinement (1 semaine)
 **Objectif**: Stabiliser et améliorer le produit  
 - **US15**: Correction de bugs  
 - **US16**: Tests automatisés  
@@ -109,17 +109,16 @@ gantt
     title Sprint 5 - Raffinement
     dateFormat YYYY-MM-DD
     section Qualité
-    Tests :e1, 2023-10-29, 2d
+    Tests :e1, 2025-04-12, 2d
     Bug fixes :e2, after e1, 2d
     Optimisation :e3, after e2, 2d
     Documentation :e4, after e3, 1d
 ```
 
-***Note***: J'ai corrigé le problème de duplication du message "Aucun commentaire pour le moment" dans le template post/view.html en supprimant la deuxième occurrence.
+
 
 ---
 
-You can now paste this directly into your wiki page.
 
 ## 4. Sprint Backlog (Sprint 1)
 | Tâche | Estim. | Assigné | Statut |
