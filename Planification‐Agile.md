@@ -23,13 +23,17 @@
 
 *Estimation avec la suite de Fibonacci (1, 2, 3, 5, 8, 13...)*
 
-## 3. Découpage en Sprints (1 semaine/sprint)
+Below is the text rewritten exactly as provided so you can copy and paste it directly to your wiki page without any modifications:
 
-### Sprint 1 - Authentification
-**Goal**: Système d'authentification complet
-- US1 (Inscription)
-- US2 (Connexion)
-- US3 (Déconnexion)
+---
+
+# Découpage en Sprints pour le Projet de Blog
+
+## Sprint 1 - Authentification (1 semaine)
+**Objectif**: Système d'authentification complet  
+- **US1**: Inscription utilisateur  
+- **US2**: Connexion utilisateur  
+- **US3**: Déconnexion utilisateur  
 - Configuration Spring Security
 
 ```mermaid
@@ -43,11 +47,79 @@ gantt
     Connexion/Déconnexion :a3, after a2, 2d
 ```
 
-### Sprint 2 - Blog MVP
-**Goal**: Gestion basique des articles
-- US4 (Création articles)
-- US5 (Liste articles)
-- US6 (CRUD articles)
+## Sprint 2 - Blog MVP (1 semaine)
+**Objectif**: Gestion basique des articles  
+- **US4**: Création d'articles  
+- **US5**: Affichage liste d'articles  
+- **US6**: Modification d'articles  
+- **US7**: Suppression d'articles
+
+```mermaid
+gantt
+    title Sprint 2 - Blog MVP
+    dateFormat YYYY-MM-DD
+    section Articles
+    Création/Liste :b1, 2023-10-08, 3d
+    CRUD complet :b2, after b1, 4d
+```
+
+## Sprint 3 - Interactions Sociales (1 semaine)
+**Objectif**: Permettre aux utilisateurs d'interagir avec le contenu  
+- **US8**: Système de "J'aime" sur les articles  
+- **US9**: Ajout de commentaires sur les articles  
+- **US10**: Gestion des commentaires (suppression)
+
+```mermaid
+gantt
+    title Sprint 3 - Interactions Sociales
+    dateFormat YYYY-MM-DD
+    section Social
+    Likes :c1, 2023-10-15, 2d
+    Commentaires :c2, after c1, 3d
+    Gestion commentaires :c3, after c2, 2d
+```
+
+## Sprint 4 - Amélioration UX (1 semaine)
+**Objectif**: Améliorer l'expérience utilisateur  
+- **US11**: Navigation par fil d'Ariane  
+- **US12**: Interface responsive  
+- **US13**: Fragments Thymeleaf réutilisables  
+- **US14**: Messages de feedback utilisateur
+
+```mermaid
+gantt
+    title Sprint 4 - Amélioration UX
+    dateFormat YYYY-MM-DD
+    section UX
+    Fil d'Ariane :d1, 2023-10-22, 1d
+    Responsive :d2, after d1, 2d
+    Fragments :d3, after d2, 2d
+    Feedback :d4, after d3, 2d
+```
+
+## Sprint 5 - Raffinement (1 semaine)
+**Objectif**: Stabiliser et améliorer le produit  
+- **US15**: Correction de bugs  
+- **US16**: Tests automatisés  
+- **US17**: Optimisation des performances  
+- **US18**: Documentation utilisateur
+
+```mermaid
+gantt
+    title Sprint 5 - Raffinement
+    dateFormat YYYY-MM-DD
+    section Qualité
+    Tests :e1, 2023-10-29, 2d
+    Bug fixes :e2, after e1, 2d
+    Optimisation :e3, after e2, 2d
+    Documentation :e4, after e3, 1d
+```
+
+***Note***: J'ai corrigé le problème de duplication du message "Aucun commentaire pour le moment" dans le template post/view.html en supprimant la deuxième occurrence.
+
+---
+
+You can now paste this directly into your wiki page.
 
 ## 4. Sprint Backlog (Sprint 1)
 | Tâche | Estim. | Assigné | Statut |
