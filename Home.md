@@ -68,36 +68,46 @@ Le système distingue trois types d'utilisateurs, chacun avec des permissions et
 - Support navigateurs: Chrome, Firefox, Edge  
 
 
+
+---
+
 ## 5. Gestion des Versions Git
 
-### Stratégie de Branches
+### 🔀 Stratégie de Branches
 
-La gestion du code source adopte le modèle Gitflow avec les branches suivantes:
+La gestion du code source suit une stratégie personnalisée, avec plusieurs branches parallèles reflétant les travaux de développement et d’intégration continue :
 
 ```mermaid
 gitGraph
+  commit id: "Initial commit"
+  branch master
+  checkout master
+  commit id: "Ajout des tests et outils de couverture"
+  branch abdelah
+  checkout abdelah
+  commit id: "Fix UI + Ajout de la doc"
+  checkout master
+  branch mehdi
+  checkout mehdi
+  commit id: "Ajout de GitHub Actions CI"
   commit
-  branch develop
-  checkout develop
-  commit
-  branch feature/auth
-  commit
-  commit
-  checkout develop
-  merge feature/auth
-  branch release/v1.0
-  commit
-  checkout main
-  merge release/v1.0
 ```
 
-### Organisation des Branches
+### 📁 Organisation des Branches
 
-- **main**: Code de production stable
-- **develop**: Intégration continue des fonctionnalités
-- **feature/xxx**: Branches de développement de fonctionnalités
-- **release/x.x**: Préparation des versions pour production
-- **hotfix/xxx**: Corrections urgentes sur production
+- **`master`** : Branche principale pour les versions stables.
+- **`abdelah`** : Branche de développement avec des améliorations d'UI et documentation.
+- **`mehdi`** : Branche pour la mise en place de GitHub Actions (CI/CD).
+
+### 🔗 Dépôt Distant
+
+```
+https://github.com/abou57mehdi/Blog_Spring
+```
+
+---
+
+
 
 ### Bonnes Pratiques
 
