@@ -29,7 +29,7 @@ Le système distingue trois types d'utilisateurs, chacun avec des permissions et
 
 ### 🔐 Authentification
 - **FR1**: Inscription avec validation email  
-- **FR2**: Connexion sécurisée (JWT)  
+- **FR2**: Connexion sécurisée (SprinbootSecurity/par sessions)  
 - **FR3**: Réinitialisation de mot de passe  
 
 ### ✍️ Gestion de Contenu
