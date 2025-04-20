@@ -79,18 +79,21 @@ La gestion du code source suit une stratégie personnalisée, avec plusieurs bra
 
 ```mermaid
 gitGraph
-  commit id: "Initial commit"
-  branch master
-  checkout master
-  commit id: "Ajout des tests et outils de couverture"
-  branch abdelah
-  checkout abdelah
-  commit id: "Fix UI + Ajout de la doc"
-  checkout master
-  branch mehdi
-  checkout mehdi
-  commit id: "Ajout de GitHub Actions CI"
-  commit
+   commit id: "b26fdco" tag: "Initial commit"
+   branch master
+   checkout master
+   branch mehdi
+   checkout mehdi
+   commit id: "5483347" tag: "Docs & comments fix"
+   commit id: "Ajout de GitHub Actions CI"
+   checkout master
+   commit id: "f950a35" tag: "Added tests"
+   branch abdelah
+   checkout abdelah
+   commit id: "f17de75" tag: "Created images"
+   branch CI/CD
+   checkout master
+   merge abdelah
 ```
 
 ### 📁 Organisation des Branches
@@ -98,6 +101,7 @@ gitGraph
 - **`master`** : Branche principale pour les versions stables.
 - **`abdelah`** : Branche de développement avec des améliorations d'UI et documentation.
 - **`mehdi`** : Branche pour la mise en place de GitHub Actions (CI/CD).
+- **`CI/CD`**: Branche dédiée à l’automatisation des pipelines d’intégration et de déploiement continus.
 
 ### 🔗 Dépôt Distant
 
