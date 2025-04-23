@@ -1,4 +1,4 @@
-****# ### # 📝 Cahier des Charges - Projet Blog Spring Boot****
+# ### # 📝 Cahier des Charges - Projet Blog Spring Boot
 
 ## 1. Description du Projet
 
@@ -67,15 +67,13 @@ Le système distingue trois types d'utilisateurs, chacun avec des permissions et
 ### 📱 Compatibilité
 - Support navigateurs: Chrome, Firefox, Edge  
 
-
-
 ---
 
 ## 5. Gestion des Versions Git
 
 ### 🔀 Stratégie de Branches
 
-La gestion du code source suit une stratégie personnalisée, avec plusieurs branches parallèles reflétant les travaux de développement et d’intégration continue :
+La gestion du code source suit une stratégie personnalisée, avec plusieurs branches parallèles reflétant les travaux de développement et d'intégration continue :
 
 ```mermaid
 gitGraph
@@ -101,7 +99,7 @@ gitGraph
 - **`master`** : Branche principale pour les versions stables.
 - **`abdelah`** : Branche de développement avec des améliorations d'UI et documentation.
 - **`mehdi`** : Branche pour la mise en place de GitHub Actions (CI/CD).
-- **`CI/CD`**: Branche dédiée à l’automatisation des pipelines d’intégration et de déploiement continus.
+- **`CI/CD`**: Branche dédiée à l'automatisation des pipelines d'intégration et de déploiement continus.
 
 ### 🔗 Dépôt Distant
 
@@ -111,11 +109,9 @@ https://github.com/abou57mehdi/Blog_Spring
 
 ---
 
-
-
 ### Bonnes Pratiques
 
 - Commits atomiques avec messages descriptifs
 - Pull requests obligatoires avant fusion vers develop
 - Tests automatisés validés avant fusion
-- Utilisation de tags pour marquer les versions
+- Utilisation de tags pour marquer les versions 
