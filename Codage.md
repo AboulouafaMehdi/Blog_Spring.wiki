@@ -15,7 +15,6 @@ Le projet Blog_Spring est une application web de blog développée avec Spring B
 **Collaborateurs** :
 - abou57mehdi (propriétaire)
 - Abdelah (collaborateur)
-- mehdi (collaborateur)
 
 ## 4. Structure du projet
 Le projet suit une architecture MVC (Model-View-Controller) :
